@@ -1,8 +1,8 @@
 # Akhil T V
 
-**Software Engineer · Backend Systems, Agentic AI & Applied ML**
+**Software Engineer · Backend Systems, Data Pipelines & AI-Integrated Applications**
 
-I design and ship end-to-end software systems where backend architecture, live data pipelines, deterministic guardrails, and multimodal AI work together in production — from stateful LangGraph agents and cloud-deployed browser extensions to offline-first mobile edge AI.
+I build backend systems, API integrations, and end-to-end data pipelines — from ingesting, cleaning, and validating data to routing it across storage layers and applications. On top of that foundation, I design orchestrated AI workflows and applied ML services that integrate models cleanly into real-world software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akhil--tv019-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhil-tv019/)
 [![Email](https://img.shields.io/badge/Email-akhil0official%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akhil0official@gmail.com)
