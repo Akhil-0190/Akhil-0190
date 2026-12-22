@@ -1,74 +1,110 @@
-# Akhil T V
+<p align="center">
+  <img src="assets/banner.svg" alt="Akhil T V — Software Engineer · Backend Systems, API Development, Data Pipelines & Applied AI" width="100%" />
+</p>
 
-**Software Engineer · Backend Systems, Data Pipelines & AI-Integrated Applications**
+<p align="center">
+  <a href="https://www.linkedin.com/in/akhil-tv019/"><img src="https://img.shields.io/badge/LinkedIn-akhil--tv019-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akhil0official@gmail.com"><img src="https://img.shields.io/badge/Email-akhil0official%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="#featured-systems"><img src="https://img.shields.io/badge/Featured_Systems-4_Flagships-0F172A?style=flat-square&logo=github&logoColor=38BDF8" alt="Featured Systems" /></a>
+  <a href="#beyond-public-repos"><img src="https://img.shields.io/badge/InnoVent_2024-Top_10_%2F_2%2C516_Entries-0F172A?style=flat-square&labelColor=0E7490" alt="Tata Technologies InnoVent Top 10" /></a>
+</p>
 
-I build backend systems, API integrations, and end-to-end data pipelines — from ingesting, cleaning, and validating data to routing it across storage layers and applications. On top of that foundation, I design orchestrated AI workflows and applied ML services that integrate models cleanly into real-world software.
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-akhil--tv019-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akhil-tv019/)
-[![Email](https://img.shields.io/badge/Email-akhil0official%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:akhil0official@gmail.com)
+I am a **Software Engineer** focused on building the **backend systems** that power applications behind the scenes, **API design and development**, **data pipelines and workflows**, and **applied AI**—combining deterministic engineering guardrails with practical AI integration to ship reliable, end-to-end software.
+
+<p align="center">
+  <img src="assets/architecture.svg" alt="Engineering Architecture: Data Pipelines, System Backends, API Development, and Applied AI" width="100%" />
+</p>
+
+---
+
+## Beyond Public Repos
+
+Selected production and competition systems whose codebases are confidential:
+
+| System / Role | Scale & Recognition | Engineering Highlights |
+|---|---|---|
+| **BlazeEdge**<br/>*Automotive Intelligence & OEM Analytics* | **National Top 10 Finalist** out of **2,516 entries** (9,389 participants, 267 institutions) · *Tata Technologies InnoVent 2024* | Resumable Scrapy/Pandas/NumPy pipelines across 200+ models & 1,500+ variants into MongoDB (async Motor + aggregation pipelines), hierarchical map-reduce Ollama scoring on GCP GPU VMs, two-stage MongoDB + Pinecone hybrid matching with bidirectional user/car vector feedback, and Azure OpenAI (`AutoBuddy`) + OEM analytics. |
+| **Institutional Production Systems**<br/>*Student Onboarding & Central Library* | **1,500+ students** onboarded · **Principal Letter of Appreciation** (*RIT Central Library*) | Built a multi-step onboarding portal (`Node.js`, `Express`, `MongoDB`, `Azure Blob Storage` dual-storage, OTP auth, upsert deduplication) deployed across campus labs, plus a `Python`/`Flask`/`MongoDB` library automation platform migrating raw Excel catalogs into daily librarian workflows. |
+| **Accenture**<br/>*Associate Software Engineer* | **Full-Time** · *Bengaluru* | Working in the enterprise data engineering domain. |
 
 ---
 
 ## Featured Systems
 
-### 🎯 [Talent Market Scout Agent](https://github.com/Akhil-0190/talent-market-scout-agent)
-A human-in-the-loop AI agent that turns hiring requests into evidence-backed talent market briefs grounded in live job postings. Built on an explicit **LangGraph `StateGraph`** with side-effect-free `interrupt()` / `Command(resume=...)` checkpoints, bounded search broadening, parallel `Send` batch extraction, cross-run `Store` preference memory, and **zero-LLM-arithmetic** deterministic Python analytics for normalized salary quartiles and skill frequency. Exposed via both a FastAPI Web UI and Rich CLI.
-
-`Python` · `LangGraph` · `LangChain` · `Gemini` · `FastAPI` · `Adzuna API` · `Pydantic` · `Docker`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Akhil-0190/talent-market-scout-agent">Talent Market Scout Agent</a></h3>
+      <p>
+        <a href="https://github.com/Akhil-0190/talent-market-scout-agent"><img src="https://img.shields.io/badge/Solo-0F172A?style=flat-square" alt="Solo" /></a>
+        <a href="https://github.com/Akhil-0190/talent-market-scout-agent"><img src="https://img.shields.io/badge/LangGraph_HITL-0369A1?style=flat-square" alt="LangGraph HITL" /></a>
+        <a href="https://github.com/Akhil-0190/talent-market-scout-agent"><img src="https://img.shields.io/badge/FastAPI_+_CLI-1E293B?style=flat-square" alt="FastAPI and CLI" /></a>
+      </p>
+      <p>Human-in-the-loop market intelligence agent converting hiring requests into evidence-backed JSON/Markdown briefs from live job postings. Features a stateful <b>LangGraph <code>StateGraph</code></b> with side-effect-free <code>interrupt()</code> checkpoints, bounded search broadening, parallel <code>Send</code> extraction, persistent preference memory, and <b>zero-LLM-arithmetic</b> deterministic Python analytics for normalized salary quartiles and skill frequency.</p>
+      <p><code>Python</code> · <code>LangGraph</code> · <code>Gemini</code> · <code>FastAPI</code> · <code>Adzuna API</code> · <code>Pydantic</code> · <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Akhil-0190/locallens-app-prototype">LocalLens</a></h3>
+      <p>
+        <a href="https://github.com/Akhil-0190/locallens-app-prototype"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
+        <a href="https://github.com/Akhil-0190/locallens-app-prototype/releases/tag/v2.0.3"><img src="https://img.shields.io/badge/Download_APK-v2.0.3-0E7490?style=flat-square&logo=android&logoColor=white" alt="Download APK v2.0.3" /></a>
+        <a href="https://github.com/Akhil-0190/locallens-app-prototype"><img src="https://img.shields.io/badge/On--Device_Edge_AI-1E293B?style=flat-square" alt="On-Device Edge AI" /></a>
+      </p>
+      <p>Offline-first AI neighborhood discovery app and street co-pilot pairing a <b>Flutter/Dart</b> client and <b>TypeScript Firebase Functions v2</b> backend with <b>Gemini 3.8 Flash &amp; Live</b>, 768-dim Firestore vector matchmaking, Google Maps Platform (Places New, Routes, Weather), atomic hourly venue capacity caps, Razorpay verification, and <b>offline Gemma 4 E2B (LiteRT-LM)</b> inference via a hardware-gated Kotlin bridge.</p>
+      <p><code>Flutter</code> · <code>TypeScript</code> · <code>Kotlin</code> · <code>Firebase v2</code> · <code>Gemini 3.8</code> · <code>Gemma 4 E2B</code> · <code>Maps API</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Akhil-0190/ContextStream">ContextStream</a></h3>
+      <p>
+        <a href="https://github.com/Akhil-0190/ContextStream"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
+        <a href="https://contextstream-fwci3cdaba-el.a.run.app/"><img src="https://img.shields.io/badge/Live_Prototype-Cloud_Run-0284C7?style=flat-square&logo=googlecloud&logoColor=white" alt="Live Prototype" /></a>
+        <a href="https://github.com/Akhil-0190/ContextStream/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Extension-v0.1.0-1E293B?style=flat-square&logo=googlechrome&logoColor=white" alt="Extension v0.1.0" /></a>
+      </p>
+      <p>Consent-first YouTube companion (<b>Chrome/Brave Manifest V3</b> extension + <b>Google Cloud Run</b> Node.js backend) for on-demand visual object discovery during playback. Runs bundled <b>MediaPipe EfficientDet Lite0</b> locally in a browser Web Worker to track candidate objects, paired with Firebase-authenticated Gemini multimodal analysis, multi-provider visual/product search, and an opt-in shared <b>Firestore</b> discovery cache.</p>
+      <p><code>Node.js</code> · <code>Chrome MV3</code> · <code>MediaPipe</code> · <code>Gemini</code> · <code>Cloud Run</code> · <code>Firestore</code> · <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Akhil-0190/AI-Log-Monitoring-System">AI Log Monitoring System</a></h3>
+      <p>
+        <a href="https://github.com/Akhil-0190/AI-Log-Monitoring-System"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
+        <a href="https://github.com/Akhil-0190/AI-Log-Monitoring-System"><img src="https://img.shields.io/badge/Local_LLM-Ollama_Llama_3.2-1E293B?style=flat-square" alt="Local LLM" /></a>
+      </p>
+      <p>Real-time microservice observability and incident investigation platform combining streaming log ingestion, 10-feature latency/error engineering, periodic-retraining <b>Isolation Forest</b> anomaly detection, KMeans behavior clustering, 10-second dependency-graph incident correlation, multi-factor root cause scoring, and asynchronous <b>Ollama (<code>llama3.2</code>)</b> operational diagnosis in an interactive dashboard.</p>
+      <p><code>Python</code> · <code>scikit-learn</code> · <code>Isolation Forest</code> · <code>Ollama</code> · <code>Streamlit</code> · <code>Plotly</code> · <code>Pandas</code></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🧭 [LocalLens](https://github.com/Akhil-0190/locallens-app-prototype) · [Latest APK (`v2.0.3`)](https://github.com/Akhil-0190/locallens-app-prototype/releases/tag/v2.0.3)
-An AI-powered, crowd-throttled neighborhood discovery app and offline-first street co-pilot built collaboratively for Startup Buildathon India 2026. Combines a **Flutter/Dart** mobile client and **TypeScript Firebase Cloud Functions v2** backend with **Gemini 3.8 Flash & Live**, **768-dim vector matchmaking**, **Google Maps Platform** (Places New, Routes, Weather), atomic hourly venue capacity caps, dynamic Plan-B walking reroutes, Razorpay payments, and **100% offline edge mode** powered by on-device **Gemma 4 E2B (LiteRT-LM)** and disk-cached map tiles.
+## More Public Projects
 
-`Flutter` · `Dart` · `TypeScript` · `Kotlin` · `Firebase Functions v2` · `Firestore` · `Gemini 3.8` · `Gemma 4 E2B` · `Google Maps Platform` · `Drift SQLite`
-
----
-
-### 🎥 [ContextStream](https://github.com/Akhil-0190/ContextStream) · [Live Prototype](https://contextstream-fwci3cdaba-el.a.run.app/) · [Extension (`v0.1.0`)](https://github.com/Akhil-0190/ContextStream/releases/tag/v0.1.0)
-A consent-first YouTube companion (Chrome/Brave Manifest V3 extension + Google Cloud Run backend) for identifying and exploring visible objects during playback on demand. Runs a bundled **MediaPipe EfficientDet Lite0** detector locally in a browser Web Worker to track candidate objects, pairs cropped frames with multimodal **Gemini** analysis and live multi-provider visual/product search, and uses Firebase Auth with an opt-in shared **Firestore** discovery cache.
-
-`Node.js` · `JavaScript` · `Chrome Extension (MV3)` · `MediaPipe` · `Gemini` · `Google Cloud Run` · `Firebase Auth` · `Firestore` · `Docker`
-
----
-
-### 📊 [AI Log Monitoring System](https://github.com/Akhil-0190/AI-Log-Monitoring-System)
-An end-to-end observability and incident investigation platform combining real-time log ingestion, 10-feature latency/error engineering, periodic-retraining **Isolation Forest** anomaly detection, KMeans behavior clustering, dependency-aware incident correlation, multi-factor root cause analysis, and local **Ollama (`llama3.2`)** operational diagnosis in an interactive Streamlit dashboard.
-
-`Python` · `Streamlit` · `scikit-learn` · `Isolation Forest` · `Plotly` · `Ollama (Llama 3.2)` · `Pandas`
-
----
-
-### 🔬 [ResearchAgent](https://github.com/Akhil-0190/research-agent)
-An autonomous academic research assistant backed by **IBM Granite (`ibm/granite-3-8b-instruct`)** on IBM watsonx.ai and the arXiv API. Automates query refinement, paper retrieval, abstract summarization, APA/IEEE/BibTeX citation formatting, hypothesis generation, and structured report drafting via both a FastAPI/React pipeline and a self-reflecting tool-planning agent loop.
-
-`Python` · `FastAPI` · `React` · `Tailwind CSS` · `IBM Granite` · `IBM watsonx.ai` · `arXiv API`
-
----
-
-## More Projects
-
-| Project | What It Does | Core Stack |
-|---|---|---|
-| **[Critical Resource Management System](https://github.com/Akhil-0190/Critical-Resource-Management-System)** | Enterprise resource forecasting, anomaly logging, and BI pipeline orchestrated with Informatica IICS and Snowflake | `Python` · `Informatica IICS` · `Snowflake` · `Azure OpenAI` · `LangChain` · `Power BI` |
-| **[Review Analyzer](https://github.com/Akhil-0190/review-analyzer)** | Unsupervised fake-review detection combining SpaCy lemmatization, VADER sentiment, TF-IDF, LOF, Isolation Forest, and Chart.js | `Node.js` · `Express` · `Python` · `SpaCy` · `NLTK` · `scikit-learn` · `Chart.js` |
-| **[Smart Sight (YOLOv7 GUI)](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI)** | Desktop GUI wrapping YOLOv7 PyTorch inference for configurable image, video, and webcam object detection | `Python` · `YOLOv7` · `PyTorch` · `OpenCV` · `Tkinter` |
-| **[Textile Waste Valorization System](https://github.com/Akhil-0190/Textile-Ledger-textile-waste-valorization-system)** | Sustainability prototype calculating digital cryptocurrency incentives for textile recycling with session authentication | `Node.js` · `Express` · `JavaScript` · `HTML/CSS` |
+| Project | Authorship | What It Does | Core Stack |
+|---|---|---|---|
+| **[ResearchAgent](https://github.com/Akhil-0190/research-agent)** | Solo | Autonomous academic research assistant automating arXiv retrieval, abstract summarization, APA/IEEE/BibTeX citations, hypothesis generation, and self-reflecting tool loops | `Python` · `FastAPI` · `React` · `IBM Granite` · `watsonx.ai` · `arXiv API` |
+| **[Critical Resource Management System](https://github.com/Akhil-0190/Critical-Resource-Management-System)** | Collaborative | Enterprise resource forecasting, anomaly logging, and BI pipeline orchestrated with Informatica IICS, Snowflake, and Azure OpenAI | `Python` · `Informatica IICS` · `Snowflake` · `Azure OpenAI` · `LangChain` · `Power BI` |
+| **[Review Analyzer](https://github.com/Akhil-0190/review-analyzer)** | Solo | Unsupervised fake-review detection combining SpaCy lemmatization, VADER sentiment, TF-IDF, Local Outlier Factor, Isolation Forest, and Chart.js | `Node.js` · `Express` · `Python` · `SpaCy` · `NLTK` · `scikit-learn` |
+| **[Smart Sight (YOLOv7 GUI)](https://github.com/Akhil-0190/Smart-Sight-YOLOv7-GUI)** | Collaborative | Thread-safe desktop GUI wrapping YOLOv7 PyTorch inference for configurable image, video, and webcam object detection | `Python` · `YOLOv7` · `PyTorch` · `OpenCV` · `Tkinter` |
+| **[Textile Waste Valorization System](https://github.com/Akhil-0190/Textile-Ledger-textile-waste-valorization-system)** | Solo | Sustainability web prototype calculating digital cryptocurrency incentives for textile recycling with session authentication | `Node.js` · `Express` · `JavaScript` · `HTML/CSS` |
 
 ---
 
 ## Technical Stack
 
-| Area | Technologies |
+| Domain | Stack |
 |---|---|
-| **Languages** | Python, TypeScript, JavaScript, Dart, C++, SQL |
-| **Backend & Cloud** | FastAPI, Node.js, Express, Firebase Cloud Functions v2, Firestore, Google Cloud Run, Snowflake, Docker |
-| **AI & Agentic Systems** | LangGraph, LangChain, Gemini API (`Flash`, `Live`, `Embeddings`), On-Device Gemma 4 (`LiteRT-LM`), Ollama (`Llama`), IBM Granite (`watsonx.ai`), Azure OpenAI |
-| **ML, Vision & Client** | scikit-learn, SpaCy, NLTK, MediaPipe, YOLOv7, OpenCV, Flutter, React, Chrome Extensions (MV3), Streamlit, Google Maps Platform |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8) ![Dart](https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=0175C2) ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C) |
+| **Backend, APIs & Cloud** | ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=FFFFFF) ![Flask](https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=FFFFFF) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=flat-square&logo=googlecloud&logoColor=4285F4) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0F172A?style=flat-square&logoColor=38BDF8) ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) |
+| **Data Pipelines & Storage** | ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![Snowflake](https://img.shields.io/badge/Snowflake-0F172A?style=flat-square&logo=snowflake&logoColor=29B5E8) ![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=flat-square) ![Firestore](https://img.shields.io/badge/Firestore-0F172A?style=flat-square&logo=firebase&logoColor=FFA000) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E70488) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF) ![Scrapy](https://img.shields.io/badge/Scrapy-0F172A?style=flat-square&logo=scrapy&logoColor=60A839) ![SQLite](https://img.shields.io/badge/Drift_SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8) |
+| **Applied AI, ML & Clients** | ![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE) ![Gemini](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=FFFFFF) ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0F172A?style=flat-square) ![IBM Granite](https://img.shields.io/badge/IBM_Granite-0F172A?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=02569B) ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) |
 
 ---
 
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/akhil-tv019](https://www.linkedin.com/in/akhil-tv019/)
-- **Email:** [akhil0official@gmail.com](mailto:akhil0official@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/akhil-tv019/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-akhil--tv019-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="mailto:akhil0official@gmail.com"><img src="https://img.shields.io/badge/Reach_Out-akhil0official%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+</p>

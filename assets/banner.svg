@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Akhil T V — Software Engineer: Backend Systems, API Development, Data Pipelines and Applied AI">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040B1A" />
+      <stop offset="50%" stop-color="#071734" />
+      <stop offset="100%" stop-color="#0B224B" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="52%" r="42%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#040B1A" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="86%" cy="25%" r="35%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#040B1A" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="arcCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.12" />
+    </linearGradient>
+
+    <linearGradient id="arcBlue" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.15" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38BDF8" fill-opacity="0.11" />
+    </pattern>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="280" rx="14" />
+    </clipPath>
+
+    <style>
+      .flow-fast {
+        stroke-dasharray: 8 18;
+        animation: dashMove 4.5s linear infinite;
+      }
+      .flow-slow {
+        stroke-dasharray: 12 28;
+        animation: dashMove 8s linear infinite;
+      }
+      .pulse-node {
+        animation: nodePulse 3.6s ease-in-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .pulse-ring {
+        animation: ringExpand 3.6s ease-out infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .status-dot {
+        animation: statusBlink 2.8s ease-in-out infinite;
+      }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 100; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes ringExpand {
+        0% { opacity: 0.55; transform: scale(1); }
+        100% { opacity: 0; transform: scale(2.5); }
+      }
+      @keyframes statusBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.38; }
+      }
+      .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .font-mono {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background & Ambient Glows -->
+    <rect width="1200" height="280" fill="url(#bg)" />
+    <rect width="1200" height="280" fill="url(#dotGrid)" />
+    <rect width="1200" height="280" fill="url(#glowLeft)" />
+    <rect width="1200" height="280" fill="url(#glowRight)" />
+
+    <!-- Left Constellation / Network Mesh -->
+    <g fill="none">
+      <!-- Primary Sweeping Orbital Arcs -->
+      <path d="M -20 35 C 125 40, 260 115, 395 255" stroke="url(#arcCyan)" stroke-width="2" />
+      <path d="M -20 35 C 125 40, 260 115, 395 255" stroke="#67E8F9" stroke-width="1.5" stroke-opacity="0.7" class="flow-fast" />
+
+      <path d="M -30 225 C 95 165, 225 110, 445 148" stroke="url(#arcBlue)" stroke-width="1.4" />
+      <path d="M -30 225 C 95 165, 225 110, 445 148" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.55" class="flow-slow" />
+
+      <path d="M 35 -10 C 120 95, 215 190, 460 250" stroke="#1D4ED8" stroke-width="1.1" stroke-opacity="0.5" />
+      <path d="M -10 135 Q 190 35, 370 15" stroke="#0EA5E9" stroke-width="1" stroke-opacity="0.32" />
+
+      <!-- Geometric Mesh Edges -->
+      <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1">
+        <line x1="92" y1="152" x2="178" y2="72" />
+        <line x1="92" y1="152" x2="225" y2="232" />
+        <line x1="178" y1="72" x2="296" y2="142" />
+        <line x1="225" y1="232" x2="296" y2="142" />
+        <line x1="296" y1="142" x2="395" y2="246" />
+        <line x1="178" y1="72" x2="288" y2="52" />
+        <line x1="288" y1="52" x2="296" y2="142" />
+        <line x1="92" y1="152" x2="20" y2="95" />
+        <line x1="92" y1="152" x2="32" y2="235" />
+      </g>
+    </g>
+
+    <!-- Network Nodes -->
+    <g filter="url(#softGlow)">
+      <!-- Focal Cyan Node -->
+      <circle cx="92" cy="152" r="7" fill="none" stroke="#22D3EE" stroke-width="1.5" class="pulse-ring" />
+      <circle cx="92" cy="152" r="6" fill="#22D3EE" class="pulse-node" />
+
+      <!-- Secondary Nodes -->
+      <circle cx="178" cy="72" r="4.5" fill="#38BDF8" class="pulse-node" />
+      <circle cx="225" cy="232" r="4.5" fill="#22D3EE" />
+      <circle cx="296" cy="142" r="3.5" fill="#60A5FA" />
+      <circle cx="395" cy="246" r="5" fill="#22D3EE" class="pulse-node" />
+      <circle cx="288" cy="52" r="2.8" fill="#7DD3FC" fill-opacity="0.85" />
+      <circle cx="20" cy="95" r="2.5" fill="#38BDF8" fill-opacity="0.7" />
+      <circle cx="32" cy="235" r="3" fill="#60A5FA" fill-opacity="0.75" />
+    </g>
+
+    <!-- Subtle Right Corner Accent -->
+    <g stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1">
+      <line x1="1095" y1="258" x2="1175" y2="205" />
+      <line x1="1095" y1="258" x2="1185" y2="275" />
+      <line x1="1175" y1="205" x2="1195" y2="155" />
+    </g>
+    <circle cx="1095" cy="258" r="3.5" fill="#3B82F6" fill-opacity="0.75" />
+    <circle cx="1175" cy="205" r="2.5" fill="#22D3EE" fill-opacity="0.6" />
+
+    <!-- Right-Aligned Identity Block (Matching LinkedIn Banner) -->
+    <g transform="translate(510, 0)">
+      <!-- Eyebrow Status Tag -->
+      <circle cx="6" cy="64" r="3.5" fill="#22D3EE" class="status-dot" />
+      <text x="18" y="68" class="font-mono" font-size="11.5" font-weight="600" letter-spacing="2.2" fill="#7DD3FC">BENGALURU, INDIA · SOFTWARE ENGINEERING</text>
+
+      <!-- Main Name -->
+      <text x="0" y="128" class="font-sans" font-size="52" font-weight="700" letter-spacing="-0.8" fill="#FFFFFF">Akhil T V</text>
+
+      <!-- Crisp Divider Line -->
+      <rect x="0" y="146" width="290" height="2.5" rx="1.25" fill="url(#accentBar)" />
+
+      <!-- Role Title -->
+      <text x="0" y="182" class="font-sans" font-size="23" font-weight="600" letter-spacing="0.1" fill="#F1F5F9">Software Engineer</text>
+
+      <!-- Four Pillars Subtitle -->
+      <text x="0" y="213" class="font-sans" font-size="15.5" font-weight="400" letter-spacing="0.25" fill="#CBD5E1">Backend Systems · API Development · Data Pipelines · Applied AI</text>
+    </g>
+  </g>
+
+  <!-- Subtle Outer Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="13.5" fill="none" stroke="#1E3A63" stroke-width="1.5" />
+</svg>
