@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/akhil-tv019/"><img src="https://img.shields.io/badge/LinkedIn-akhil--tv019-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:akhil0official@gmail.com"><img src="https://img.shields.io/badge/Email-akhil0official%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="mailto:akhil0official@gmail.com"><img src="https://img.shields.io/badge/Email-akhil0official%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -13,14 +13,9 @@ Hey — I'm **Akhil**, a curious, slightly relentless **Software Engineer** who 
 
 I spend most of my time across **system backends**, **API design & development**, **data pipelines and workflows**, and **applied AI** — wiring up the unseen layers that turn raw data and ambitious ideas into fast, dependable systems.
 
-```python
-akhil = {
-    "core_pillars": ["System Backends", "API Development", "Data Pipelines", "Applied AI"],
-    "default_mode": "curious enough to poke under the hood, relentless enough to see it through",
-    "engineering_rule": "deterministic guardrails first — AI wherever it genuinely earns its keep",
-    "north_star": "shipping practical AI systems today, growing deeper into AI development next",
-}
-```
+<p align="center">
+  <img src="assets/profile-card.svg" alt="akhil.py — Core Pillars, Default Mode, and North Star" width="100%" />
+</p>
 
 ---
 
@@ -78,11 +73,11 @@ akhil = {
 
 A few real-world and competition builds whose codebases aren't public:
 
-| System / Role | Scale & Recognition | What Was Built |
+| System | Scale & Recognition | What Was Built |
 |---|---|---|
-| **BlazeEdge**<br/>*Automotive Intelligence & OEM Analytics* | **National Top 10 Finalist** out of **2,516 entries** (9,389 participants, 267 institutions) · *Tata Technologies InnoVent 2024* | Resumable Scrapy/Pandas/NumPy pipelines across 200+ models & 1,500+ variants into MongoDB (async Motor + aggregation pipelines), hierarchical map-reduce Ollama scoring on GCP GPU VMs, two-stage MongoDB + Pinecone hybrid matching with bidirectional user/car vector feedback, and Azure OpenAI (`AutoBuddy`) + OEM analytics. |
-| **Institutional Production Systems**<br/>*Student Onboarding & Central Library* | **1,500+ students** onboarded · **Principal Letter of Appreciation** (*RIT Central Library*) | Multi-step onboarding portal (`Node.js`, `Express`, `MongoDB`, `Azure Blob Storage` dual-storage, OTP auth, upsert deduplication) deployed across campus labs, plus a `Python`/`Flask`/`MongoDB` library automation system migrating raw Excel catalogs into daily librarian workflows. |
-| **Accenture**<br/>*Associate Software Engineer* | **Full-Time** · *Bengaluru* | Working in the enterprise data engineering domain. |
+| **BlazeEdge**<br/>*Automotive Intelligence & OEM Analytics* | **National Top 10 Finalist** out of **2,516 entries** (9,389 participants, 267 institutions) · *Tata Technologies InnoVent 2024* | Resumable Scrapy/Pandas/NumPy pipelines across 200+ models & 1,500+ variants into MongoDB (async Motor + aggregation pipelines), hierarchical map-reduce Ollama scoring on GCP GPU VMs, two-stage MongoDB + Pinecone hybrid matching with bidirectional user/car vector feedback, and Azure OpenAI (`AutoBuddy`) + OEM competitive analytics. |
+| **Student Data Entry Portal**<br/>*Institute-Wide Onboarding* | **1,500+ students** onboarded across campus labs | Multi-step student onboarding portal (`Node.js`, `Express`, `MongoDB`, `React`, `Azure Blob Storage`) featuring input-level validation, upsert-based deduplication, OTP student verification, master-role admin views, and a dual-storage architecture linking Azure Blob documents/images to MongoDB records. |
+| **Library Management System**<br/>*RIT Central Library* | **Principal Letter of Appreciation** · Thousands of book & student records | Built directly with library staff (`Python`, `Flask`, `MongoDB`) to replace manual registers — cleaned and migrated raw Excel catalogs into MongoDB, automating issue/return logging, fine calculations, one-click renewals/extensions, live circulation visibility, session-gated role access, and one-click CSV import/export. |
 
 ---
 
@@ -102,12 +97,20 @@ A few real-world and competition builds whose codebases aren't public:
 
 | Domain | Stack |
 |---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8) ![Dart](https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=0175C2) ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C) |
-| **Backend, APIs & Cloud** | ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=FFFFFF) ![Flask](https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=FFFFFF) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=flat-square&logo=googlecloud&logoColor=4285F4) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0F172A?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28) ![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED) |
-| **Data Pipelines & Storage** | ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![Snowflake](https://img.shields.io/badge/Snowflake-0F172A?style=flat-square&logo=snowflake&logoColor=29B5E8) ![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=flat-square) ![Firestore](https://img.shields.io/badge/Firestore-0F172A?style=flat-square&logo=firebase&logoColor=FFA000) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E70488) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF) ![Scrapy](https://img.shields.io/badge/Scrapy-0F172A?style=flat-square&logo=scrapy&logoColor=60A839) ![SQLite](https://img.shields.io/badge/Drift_SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8) |
-| **Applied AI, ML & Clients** | ![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE) ![Gemini](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=FFFFFF) ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0F172A?style=flat-square) ![IBM Granite](https://img.shields.io/badge/IBM_Granite-0F172A?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=02569B) ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=F89820) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8) ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C) |
+| **Backend, APIs & Cloud** | ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=FFFFFF) ![Flask](https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=FFFFFF) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=flat-square&logo=googlecloud&logoColor=4285F4) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0F172A?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28) |
+| **Data Pipelines & Storage** | ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1) ![Snowflake](https://img.shields.io/badge/Snowflake-0F172A?style=flat-square&logo=snowflake&logoColor=29B5E8) ![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=flat-square) ![Firestore](https://img.shields.io/badge/Firestore-0F172A?style=flat-square&logo=firebase&logoColor=FFA000) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E70488) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF) ![Scrapy](https://img.shields.io/badge/Scrapy-0F172A?style=flat-square&logo=scrapy&logoColor=60A839) ![SQLite](https://img.shields.io/badge/Drift_SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8) |
+| **Applied AI, ML & Clients** | ![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE) ![Gemini](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=FFFFFF) ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0F172A?style=flat-square) ![IBM Granite](https://img.shields.io/badge/IBM_Granite-0F172A?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) |
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akhil-0190/Akhil-0190/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akhil-0190/Akhil-0190/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/Akhil-0190/Akhil-0190/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <em>Always up for talking shop on backend architecture, messy data problems, or applied AI — or teaming up on something worth building.</em>
@@ -115,5 +118,5 @@ A few real-world and competition builds whose codebases aren't public:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/akhil-tv019/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-akhil--tv019-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:akhil0official@gmail.com"><img src="https://img.shields.io/badge/Say_Hi-akhil0official%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="mailto:akhil0official@gmail.com"><img src="https://img.shields.io/badge/Say_Hi-akhil0official%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
