@@ -50,6 +50,7 @@ I spend most of my time across **system backends**, **API design & development**
       <p>
         <a href="https://github.com/Akhil-0190/ContextStream"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
         <a href="https://contextstream-fwci3cdaba-el.a.run.app/"><img src="https://img.shields.io/badge/Live_Prototype-Cloud_Run-0284C7?style=flat-square&logo=googlecloud&logoColor=white" alt="Live Prototype" /></a>
+        <a href="https://drive.google.com/file/d/1ytQnbcFHkF4I2KHTYVLqxlfMNeu_dPiD/view?usp=sharing"><img src="https://img.shields.io/badge/Walkthrough-Demo_Video-0E7490?style=flat-square&logo=googledrive&logoColor=white" alt="Walkthrough Demo Video" /></a>
         <a href="https://github.com/Akhil-0190/ContextStream/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/Extension-v0.1.0-1E293B?style=flat-square&logo=googlechrome&logoColor=white" alt="Extension v0.1.0" /></a>
       </p>
       <p>Consent-first YouTube companion (<b>Chrome/Brave Manifest V3</b> extension + <b>Google Cloud Run</b> Node.js backend) for on-demand visual object discovery during playback. Runs bundled <b>MediaPipe EfficientDet Lite0</b> locally in a browser Web Worker to track candidate objects, paired with Firebase-authenticated Gemini multimodal analysis, multi-provider visual/product search, and an opt-in shared <b>Firestore</b> discovery cache.</p>
