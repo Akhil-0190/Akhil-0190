@@ -34,14 +34,14 @@ I spend most of my time across **system backends**, **API design & development**
       <p><code>Python</code> · <code>LangGraph</code> · <code>Gemini</code> · <code>FastAPI</code> · <code>Adzuna API</code> · <code>Pydantic</code> · <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akhil-0190/locallens-app-prototype">LocalLens</a></h3>
+      <h3><a href="https://github.com/goddy04/KhaataVoice">KhaataVoice</a></h3>
       <p>
-        <a href="https://github.com/Akhil-0190/locallens-app-prototype"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
-        <a href="https://github.com/Akhil-0190/locallens-app-prototype/releases/tag/v2.0.3"><img src="https://img.shields.io/badge/Download_APK-v2.0.3-0E7490?style=flat-square&logo=android&logoColor=white" alt="Download APK v2.0.3" /></a>
-        <a href="https://github.com/Akhil-0190/locallens-app-prototype"><img src="https://img.shields.io/badge/On--Device_Edge_AI-1E293B?style=flat-square" alt="On-Device Edge AI" /></a>
+        <a href="https://github.com/goddy04/KhaataVoice"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
+        <a href="https://khaatavoice-prod.web.app/"><img src="https://img.shields.io/badge/Live_App-Firebase-0284C7?style=flat-square&logo=firebase&logoColor=white" alt="Live App" /></a>
+        <a href="https://drive.google.com/file/d/1Q4gjTTaOFu0YpWap2shqNM_dolsRp2Ex/view?usp=drivesdk"><img src="https://img.shields.io/badge/Walkthrough-Demo_Video-0E7490?style=flat-square&logo=googledrive&logoColor=white" alt="Walkthrough Demo Video" /></a>
       </p>
-      <p>Offline-first AI neighborhood discovery app and street co-pilot pairing a <b>Flutter/Dart</b> client and <b>TypeScript Firebase Functions v2</b> backend with <b>Gemini 3.8 Flash &amp; Live</b>, 768-dim Firestore vector matchmaking, Google Maps Platform (Places New, Routes, Weather), atomic hourly venue capacity caps, Razorpay verification, and <b>offline Gemma 4 E2B (LiteRT-LM)</b> inference via a hardware-gated Kotlin bridge.</p>
-      <p><code>Flutter</code> · <code>TypeScript</code> · <code>Kotlin</code> · <code>Firebase v2</code> · <code>Gemini 3.8</code> · <code>Gemma 4 E2B</code> · <code>Maps API</code></p>
+      <p>Real-time multilingual (Hinglish/Tanglish) voice-to-ERP platform for FMCG field distribution. Streams 16 kHz AudioWorklet PCM over WebSockets to <b>Vertex AI Gemini Live</b> through a <b>FastAPI Governance Agent Gateway</b>, commits idempotently to <b>live Odoo 19 ERP</b> with deterministic policy guardrails and HITL manager approvals, and meters <b>SHA-256 hash-chained audit logs</b> &amp; live unit economics in <b>BigQuery</b>.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>Vertex AI Gemini Live</code> · <code>Odoo 19</code> · <code>Firestore</code> · <code>BigQuery</code> · <code>React</code></p>
     </td>
   </tr>
   <tr>
@@ -57,13 +57,14 @@ I spend most of my time across **system backends**, **API design & development**
       <p><code>Node.js</code> · <code>Chrome MV3</code> · <code>MediaPipe</code> · <code>Gemini</code> · <code>Cloud Run</code> · <code>Firestore</code> · <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Akhil-0190/AI-Log-Monitoring-System">AI Log Monitoring System</a></h3>
+      <h3><a href="https://github.com/Akhil-0190/locallens-app-prototype">LocalLens</a></h3>
       <p>
-        <a href="https://github.com/Akhil-0190/AI-Log-Monitoring-System"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
-        <a href="https://github.com/Akhil-0190/AI-Log-Monitoring-System"><img src="https://img.shields.io/badge/Local_LLM-Ollama_Llama_3.2-1E293B?style=flat-square" alt="Local LLM" /></a>
+        <a href="https://github.com/Akhil-0190/locallens-app-prototype"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
+        <a href="https://github.com/Akhil-0190/locallens-app-prototype/releases/tag/v2.0.3"><img src="https://img.shields.io/badge/Download_APK-v2.0.3-0E7490?style=flat-square&logo=android&logoColor=white" alt="Download APK v2.0.3" /></a>
+        <a href="https://github.com/Akhil-0190/locallens-app-prototype"><img src="https://img.shields.io/badge/On--Device_Edge_AI-1E293B?style=flat-square" alt="On-Device Edge AI" /></a>
       </p>
-      <p>Real-time microservice observability and incident investigation platform combining streaming log ingestion, 10-feature latency/error engineering, periodic-retraining <b>Isolation Forest</b> anomaly detection, KMeans behavior clustering, 10-second dependency-graph incident correlation, multi-factor root cause scoring, and asynchronous <b>Ollama (<code>llama3.2</code>)</b> operational diagnosis in an interactive dashboard.</p>
-      <p><code>Python</code> · <code>scikit-learn</code> · <code>Isolation Forest</code> · <code>Ollama</code> · <code>Streamlit</code> · <code>Plotly</code> · <code>Pandas</code></p>
+      <p>Offline-first AI neighborhood discovery app and street co-pilot pairing a <b>Flutter/Dart</b> client and <b>TypeScript Firebase Functions v2</b> backend with <b>Gemini 3.8 Flash &amp; Live</b>, 768-dim Firestore vector matchmaking, Google Maps Platform (Places New, Routes, Weather), atomic hourly venue capacity caps, Razorpay verification, and <b>offline Gemma 4 E2B (LiteRT-LM)</b> inference via a hardware-gated Kotlin bridge.</p>
+      <p><code>Flutter</code> · <code>TypeScript</code> · <code>Kotlin</code> · <code>Firebase v2</code> · <code>Gemini 3.8</code> · <code>Gemma 4 E2B</code> · <code>Maps API</code></p>
     </td>
   </tr>
 </table>
@@ -86,6 +87,7 @@ A few real-world and competition builds whose codebases aren't public:
 
 | Project | Authorship | What It Does | Core Stack |
 |---|---|---|---|
+| **[AI Log Monitoring System](https://github.com/Akhil-0190/AI-Log-Monitoring-System)** | Collaborative | Real-time microservice observability with Isolation Forest anomaly detection, KMeans clustering, dependency-graph root cause analysis, and local Ollama (`llama3.2`) diagnosis | `Python` · `scikit-learn` · `Ollama` · `Streamlit` · `Plotly` · `Pandas` |
 | **[ResearchAgent](https://github.com/Akhil-0190/research-agent)** | Solo | Autonomous academic research assistant automating arXiv retrieval, abstract summarization, APA/IEEE/BibTeX citations, hypothesis generation, and self-reflecting tool loops | `Python` · `FastAPI` · `React` · `IBM Granite` · `watsonx.ai` · `arXiv API` |
 | **[Critical Resource Management System](https://github.com/Akhil-0190/Critical-Resource-Management-System)** | Collaborative | Enterprise resource forecasting, anomaly logging, and BI pipeline orchestrated with Informatica IICS, Snowflake, and Azure OpenAI | `Python` · `Informatica IICS` · `Snowflake` · `Azure OpenAI` · `LangChain` · `Power BI` |
 | **[Review Analyzer](https://github.com/Akhil-0190/review-analyzer)** | Solo | Unsupervised fake-review detection combining SpaCy lemmatization, VADER sentiment, TF-IDF, Local Outlier Factor, Isolation Forest, and Chart.js | `Node.js` · `Express` · `Python` · `SpaCy` · `NLTK` · `scikit-learn` |
@@ -100,7 +102,7 @@ A few real-world and competition builds whose codebases aren't public:
 |---|---|
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB) ![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=F89820) ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8) ![C++](https://img.shields.io/badge/C%2B%2B-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C) |
 | **Backend, APIs & Cloud** | ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-0F172A?style=flat-square&logo=express&logoColor=FFFFFF) ![Flask](https://img.shields.io/badge/Flask-0F172A?style=flat-square&logo=flask&logoColor=FFFFFF) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-0F172A?style=flat-square&logo=googlecloud&logoColor=4285F4) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0F172A?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FFCA28) |
-| **Data Pipelines & Storage** | ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1) ![Snowflake](https://img.shields.io/badge/Snowflake-0F172A?style=flat-square&logo=snowflake&logoColor=29B5E8) ![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=flat-square) ![Firestore](https://img.shields.io/badge/Firestore-0F172A?style=flat-square&logo=firebase&logoColor=FFA000) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E70488) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF) ![Scrapy](https://img.shields.io/badge/Scrapy-0F172A?style=flat-square&logo=scrapy&logoColor=60A839) ![SQLite](https://img.shields.io/badge/Drift_SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8) |
+| **Data Pipelines & Storage** | ![MongoDB](https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1) ![BigQuery](https://img.shields.io/badge/BigQuery-0F172A?style=flat-square&logo=googlebigquery&logoColor=669DF6) ![Snowflake](https://img.shields.io/badge/Snowflake-0F172A?style=flat-square&logo=snowflake&logoColor=29B5E8) ![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=flat-square) ![Firestore](https://img.shields.io/badge/Firestore-0F172A?style=flat-square&logo=firebase&logoColor=FFA000) ![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=E70488) ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=4DABCF) ![Scrapy](https://img.shields.io/badge/Scrapy-0F172A?style=flat-square&logo=scrapy&logoColor=60A839) ![SQLite](https://img.shields.io/badge/Drift_SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=38BDF8) |
 | **Applied AI, ML & Clients** | ![LangGraph](https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langchain&logoColor=22D3EE) ![Gemini](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Ollama](https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=FFFFFF) ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0F172A?style=flat-square) ![IBM Granite](https://img.shields.io/badge/IBM_Granite-0F172A?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB) |
 
 ---
