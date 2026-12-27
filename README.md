@@ -34,9 +34,9 @@ I spend most of my time across **system backends**, **API design & development**
       <p><code>Next.js 15</code> · <code>MCP SDK</code> · <code>PostgreSQL (Neon)</code> · <code>Drizzle ORM</code> · <code>Gemini 3.8 Live</code> · <code>SSE</code> · <code>Vercel</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/goddy04/KhaataVoice">KhaataVoice</a></h3>
+      <h3><a href="https://github.com/Innovo-Tribe/KhaataVoice">KhaataVoice</a></h3>
       <p>
-        <a href="https://github.com/goddy04/KhaataVoice"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
+        <a href="https://github.com/Innovo-Tribe/KhaataVoice"><img src="https://img.shields.io/badge/Collaborative-0F172A?style=flat-square" alt="Collaborative" /></a>
         <a href="https://khaatavoice-prod.web.app/"><img src="https://img.shields.io/badge/Live_App-Firebase-0284C7?style=flat-square&logo=firebase&logoColor=white" alt="Live App" /></a>
         <a href="https://drive.google.com/file/d/1Q4gjTTaOFu0YpWap2shqNM_dolsRp2Ex/view?usp=drivesdk"><img src="https://img.shields.io/badge/Walkthrough-Demo_Video-0E7490?style=flat-square&logo=googledrive&logoColor=white" alt="Walkthrough Demo Video" /></a>
       </p>
